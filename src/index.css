@@ -1,241 +1,60 @@
-/* Google Fonts MUST come first */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Herr+Von+Muellerhoff&family=Source+Sans+Pro:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700;1,900&display=swap');
 
-/* Tailwind import MUST come after fonts */
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
-
-/* Custom Theme Configuration */
-@theme {
-
-  /* =========================
-     BRAND COLORS
-  ========================== */
-
-  --color-primary: #33691E;          /* Leaf Green */
-  --color-primary-light: #4C8C2B;
-  --color-primary-dark: #1B5E20;
-
-  --color-secondary: #F9A825;        /* Turmeric Yellow */
-  --color-secondary-light: #FBC02D;
-  --color-secondary-dark: #F57F17;
-
-  --color-accent: #B71C1C;           /* Deep Red */
-  --color-accent-light: #D32F2F;
-  --color-accent-dark: #7F0000;
-
-  /* =========================
-     BACKGROUND & SURFACE
-  ========================== */
-
-  --color-background: #FAFAFA;       /* Off White */
-  --color-background-dark: #E8F5E9;  /* soft green tint */
-
-  --color-surface: #FFFFFF;
-  --color-surface-dark: #F5F5F5;
-
-  /* =========================
-     TEXT
-  ========================== */
-
-  --color-text-primary: #4E342E;     /* Brown */
-  --color-text-secondary: #6D4C41;
-  --color-text-light: #A1887F;
-
-  /* =========================
-     STATUS
-  ========================== */
-
-  --color-success: #2E7D32;
-  --color-error: #C62828;
-
-  /* =========================
-     FONTS
-  ========================== */
-
-  --font-heading: 'Playfair Display', serif;
-  --font-body: 'Inter', sans-serif;
-  --font-tamil: 'Noto Sans Tamil', sans-serif;
-
-  /* =========================
-     RADIUS
-  ========================== */
-
-  --radius-sm: 0.375rem;
-  --radius-md: 0.5rem;
-  --radius-lg: 0.75rem;
-  --radius-xl: 1rem;
-  --radius-2xl: 1.5rem;
-  --radius-full: 9999px;
-
-  /* =========================
-     SHADOWS
-  ========================== */
-
-  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1),
-               0 2px 4px -2px rgb(0 0 0 / 0.1);
-  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1),
-               0 4px 6px -4px rgb(0 0 0 / 0.1);
-  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1),
-               0 8px 10px -6px rgb(0 0 0 / 0.1);
-
-  /* =========================
-     ANIMATIONS (Keep Yours)
-  ========================== */
-
-  --animate-fade-in: fade-in 0.5s ease-out;
-  --animate-slide-up: slide-up 0.5s ease-out;
-  --animate-slide-down: slide-down 0.3s ease-out;
-  --animate-scale-in: scale-in 0.3s ease-out;
-  --animate-float: float 3s ease-in-out infinite;
-
-  @keyframes fade-in {
-    from { opacity: 0; }
-    to { opacity: 1; }
+@layer base {
+  html {
+    @apply font-sans text-base leading-relaxed;
+    scroll-behavior: smooth;
   }
-
-  @keyframes slide-up {
-    from { opacity: 0; transform: translateY(20px); }
-    to { opacity: 1; transform: translateY(0); }
+  body {
+    @apply bg-brand-red text-brand-cream;
   }
-
-  @keyframes slide-down {
-    from { opacity: 0; transform: translateY(-10px); }
-    to { opacity: 1; transform: translateY(0); }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading text-white;
   }
-
-  @keyframes scale-in {
-    from { opacity: 0; transform: scale(0.95); }
-    to { opacity: 1; transform: scale(1); }
+  a {
+    @apply transition-colors duration-200;
   }
-
-  @keyframes float {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-10px); }
+  ::-webkit-scrollbar {
+    width: 7px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-gray-300 rounded;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-400 rounded;
   }
 }
 
-
-
-
-
-/* Base Styles */
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: var(--font-body);
-  background-color: var(--color-background);
-  color: var(--color-text-primary);
-  line-height: 1.6;
-  overflow-x: hidden;
-}
-
-h1 {
-  font-family: var(--font-heading);
-  font-weight: 700;
-  letter-spacing: -0.5px;
-}
-
-h2, h3 {
-  font-family: var(--font-heading);
-  font-weight: 600;
-}
-
-h4, h5, h6 {
-  font-family: var(--font-heading);
-  font-weight: 500;
-}
-
-
-/* Tamil Text */
-.font-tamil {
-  font-family: var(--font-tamil);
-}
-
-/* Glassmorphism Utility */
-.glass {
-  background: rgba(255, 255, 255, 0.85);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.3);
-}
-
-/* Gradient Overlays */
-.gradient-overlay {
-  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.6));
-}
-
-.gradient-primary {
-  background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
-}
-
-.gradient-secondary {
-  background: linear-gradient(135deg, var(--color-secondary), var(--color-secondary-dark));
-}
-
-/* Hover Lift Effect */
-.hover-lift {
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.hover-lift:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-xl);
-}
-
-/* Veg/Non-Veg Indicators */
-.veg-indicator {
-  width: 16px;
-  height: 16px;
-  border: 2px solid #22C55E;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.veg-indicator::after {
-  content: '';
-  width: 8px;
-  height: 8px;
-  background-color: #22C55E;
-  border-radius: 50%;
-}
-
-.non-veg-indicator {
-  width: 16px;
-  height: 16px;
-  border: 2px solid #EF4444;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.non-veg-indicator::after {
-  content: '';
-  width: 0;
-  height: 0;
-  border-left: 4px solid transparent;
-  border-right: 4px solid transparent;
-  border-bottom: 8px solid #EF4444;
-}
-
-/* Scrollbar Styling */
-::-webkit-scrollbar {
-  width: 8px;
-}
-
-::-webkit-scrollbar-track {
-  background: var(--color-background-dark);
-}
-
-::-webkit-scrollbar-thumb {
-  background: var(--color-primary);
-  border-radius: var(--radius-full);
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: var(--color-primary-dark);
+@layer components {
+  .headline-secondary {
+    @apply font-script text-brand-gold;
+  }
+  .headline-primary {
+    @apply font-heading text-white font-light tracking-widest uppercase;
+  }
+  .separator-flower {
+    @apply text-brand-gold my-4 text-lg text-center;
+  }
+  .btn-primary {
+    @apply bg-brand-gold text-white px-6 py-2 font-heading font-semibold tracking-wider uppercase text-sm transition-all duration-300 hover:bg-yellow-500;
+  }
+  .btn-text {
+    @apply text-brand-gold border-b border-brand-gold pb-0.5 font-heading font-semibold tracking-wider uppercase text-sm hover:text-yellow-400 hover:border-yellow-400 transition-all duration-200;
+  }
+  .nav-link {
+    @apply text-white font-heading font-semibold tracking-wider uppercase text-sm px-4 py-2 hover:text-brand-gold transition-colors duration-200;
+  }
+  .section-container {
+    @apply max-w-site mx-auto px-4;
+  }
+  .page-header {
+    @apply relative flex items-center justify-center min-h-[60vh] overflow-hidden;
+  }
+  .page-header-overlay {
+    @apply absolute inset-0 bg-brand-red/60;
+  }
 }
