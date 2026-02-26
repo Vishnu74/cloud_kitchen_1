@@ -122,7 +122,7 @@ export default function Footer() {
                         </ul>
                     </nav>
                     <p className="text-center text-brand-cream/50 text-xs font-heading">
-                        Thalappakatti © {new Date().getFullYear()}
+                        krishnacatering © {new Date().getFullYear()}
                     </p>
                 </div>
             </div>

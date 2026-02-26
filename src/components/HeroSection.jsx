@@ -53,7 +53,7 @@ export default function HeroSection() {
                     Welcome
                 </h2>
                 <h1 className="font-heading font-extralight text-white text-3xl md:text-5xl tracking-widest uppercase mb-6">
-                    Legendary Biriyani
+                    Krishna Catering
                 </h1>
 
                 {/* Separator */}

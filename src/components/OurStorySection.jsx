@@ -13,10 +13,11 @@ export default function OurStorySection() {
                         </h1>
                         <div className="text-brand-gold text-xl mb-6">✦</div>
                         <p className="text-brand-cream/90 leading-relaxed mb-4 text-center">
-                            The Thalappakatti Biriyani Hotel's roots can be traced all the way back to 1957.
-                            Founded by Mr. Nagasamy Naidu under the name Anandha Vilas Biriyani Hotel in
-                            Dindigul. He always wore a turban called THALAPA (a traditional head dress), which
-                            over the years became synonymous with his brand and cooking styles…
+                            Krishna Catering has been serving families across Tamil Nadu with authentic and traditional flavors.
+                            We specialize in wedding feasts, engagement functions, and all celebration events.
+                            Our dishes are prepared with fresh ingredients and time-honored recipes.
+                            We believe every function deserves quality food and respectful service.
+                            At Krishna Catering, we don’t just serve meals — we serve happiness on every plate.
                         </p>
                         <Link to="/about-us" className="btn-text">
                             About Us

@@ -34,27 +34,20 @@ export default function AboutUs() {
                             <div className="text-brand-gold text-xl mb-6">✦</div>
                             <div className="text-brand-cream/90 leading-relaxed space-y-4">
                                 <p>
-                                    The Thalappakatti Biriyani Hotel's roots can be traced all the way back to 1957.
-                                    Founded by Mr. Nagasamy Naidu under the name Anandha Vilas Biriyani Hotel in
-                                    Dindigul, Tamil Nadu, India.
+                                   We proudly serve families across Tamil Nadu, bringing authentic flavors and traditional hospitality to every celebration.
                                 </p>
                                 <p>
-                                    He always wore a turban called THALAPA (a traditional head dress), which over
-                                    the years became synonymous with his brand and cooking styles. The word
-                                    "Thalappakatti" in Tamil means "one who ties his turban."
+                                    From grand wedding feasts to engagement ceremonies, birthday parties, and festive gatherings, we specialize in creating unforgettable dining experiences for life’s most important moments.
                                 </p>
                                 <p>
-                                    The secret behind this legendary taste lies in the unique preparation method —
-                                    using Seeraga Samba rice (a special variety of rice from the Dindigul region),
-                                    aged mutton, and a distinctive blend of spices that have been passed down through
-                                    generations.
+                                   Rooted in tradition and crafted with care, our catering combines classic Tamil cuisine with professional service and seamless execution. Every event is handled with dedication, quality ingredients, and attention to detail — just like we would for our own family.
                                 </p>
-                                <p>
+                                {/* <p>
                                     Today, Thalappakatti has grown from a single outlet in Dindigul to a global
                                     brand with over 100 outlets across India, UAE, Malaysia, France, USA, and Sri
                                     Lanka, maintaining the same legendary taste and quality that Mr. Nagasamy Naidu
                                     first perfected.
-                                </p>
+                                </p> */}
                             </div>
                         </div>
 

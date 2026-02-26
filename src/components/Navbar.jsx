@@ -4,17 +4,17 @@ import { NavLink, Link } from 'react-router-dom'
 const navLinks = [
     { label: 'Home', to: '/' },
     { label: 'About Us', to: '/about-us' },
-    { label: 'Menu', to: '/menu' },
-    { label: 'Order Online', to: 'https://dindigulthalappakatti.uengage.in/', external: true },
-    {
-        label: 'Gallery',
-        to: '/gallery/outlets',
-        children: [
-            { label: 'Outlets Gallery', to: '/gallery/outlets' },
-            { label: 'Celebrities Gallery', to: '/gallery/celebrities' },
-        ],
-    },
-    { label: 'Outlets', to: '/outlets' },
+    // { label: 'Menu', to: '/menu' },
+    // { label: 'Order Online', to: 'https://dindigulthalappakatti.uengage.in/', external: true },
+    // {
+    //     label: 'Gallery',
+    //     to: '/gallery/outlets',
+    //     children: [
+    //         { label: 'Outlets Gallery', to: '/gallery/outlets' },
+    //         { label: 'Celebrities Gallery', to: '/gallery/celebrities' },
+    //     ],
+    // },
+    // { label: 'Outlets', to: '/outlets' },
     {
         label: '💬 Whatsapp',
         to: 'https://api.whatsapp.com/send?phone=917825898898',
@@ -36,13 +36,13 @@ export default function Navbar() {
             <div className="max-w-site mx-auto px-4">
                 <div className="flex items-center justify-between h-20">
                     {/* Logo */}
-                    <Link to="/" className="flex-shrink-0">
-                        <img
-                            src="/images/logo-thalappakatti.gif"
-                            alt="Dindigul Thalappakatti Restaurant"
-                            className="h-16 w-auto"
-                        />
-                    </Link>
+                    <Link to="/" className="flex items-center">
+      <img
+        src="/cloudimages/krishna_logo.png"
+        alt="Krishna Catering Service"
+        className="h-14 md:h-16     w-auto object-contain"
+      />
+    </Link>
 
                     {/* Desktop Nav */}
                     <nav className="hidden lg:flex items-center gap-1">
@@ -102,8 +102,8 @@ export default function Navbar() {
                             )
                         )}
                         {/* Amenity icons */}
-                        <img src="/images/creditcard.png" alt="Credit Card Accepted" className="h-5 ml-2" />
-                        <img src="/images/halal.png" alt="Halal Certified" className="h-8 ml-1" />
+                        {/* <img src="/images/creditcard.png" alt="Credit Card Accepted" className="h-5 ml-2" />
+                        <img src="/images/halal.png" alt="Halal Certified" className="h-8 ml-1" /> */}
                     </nav>
 
                     {/* Mobile hamburger */}

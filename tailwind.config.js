@@ -18,7 +18,17 @@ export default {
             fontFamily: {
                 heading: ['"Source Sans Pro"', 'sans-serif'],
                 script: ['"Herr Von Muellerhoff"', 'serif'],
-                sans: ['"Source Sans Pro"', 'sans-serif'],
+                sans: [
+                    'ui-sans-serif',
+                    'system-ui',
+                    '-apple-system',
+                    'Segoe UI',
+                    'Roboto',
+                    'Helvetica Neue',
+                    'Arial',
+                    'Noto Sans',
+                    'sans-serif',
+                ],
             },
             maxWidth: {
                 site: '1250px',

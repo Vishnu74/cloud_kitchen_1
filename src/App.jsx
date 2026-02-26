@@ -31,11 +31,11 @@ export default function App() {
     <BrowserRouter>
       <ScrollToTop />
       <Navbar />
-      <SocialSidebar />
+      {/* <SocialSidebar /> */}
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about-us" element={<AboutUs />} />
-        <Route path="/menu" element={<Menu />} />
+        {/* <Route path="/menu" element={<Menu />} />
         <Route path="/outlets" element={<Outlets />} />
         <Route path="/gallery/outlets" element={<OutletsGallery />} />
         <Route path="/gallery/celebrities" element={<CelebritiesGallery />} />
@@ -46,7 +46,7 @@ export default function App() {
         <Route path="/investors" element={<Investors />} />
         <Route path="/privacy-policy" element={<PrivacyPolicy />} />
         <Route path="/terms-and-conditions" element={<TermsAndConditions />} />
-        <Route path="/nutritional-info" element={<NutritionalInfo />} />
+        <Route path="/nutritional-info" element={<NutritionalInfo />} /> */}
       </Routes>
       <Footer />
     </BrowserRouter>
